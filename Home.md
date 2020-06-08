@@ -1,1 +1,3 @@
-Welcome to the xcode-ci wiki!
+Welcome to the xcode-ci!
+
+`$ xcode-ci init`
